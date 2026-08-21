@@ -1,0 +1,561 @@
+{
+    "ai_map": {
+        "footprint": "H4sIAAAAAAAAA8srzckBAE/8yyUEAAAA"
+    },
+    "class_id": "com-snaplogic-pipeline",
+    "class_version": 9,
+    "link_map": {
+        "link100": {
+            "dst_id": "11111111-1111-1111-1111-000000000001",
+            "dst_view_id": "input0",
+            "isGoto": false,
+            "src_id": "11111111-1111-1111-1111-000000000000",
+            "src_view_id": "outputRows"
+        },
+        "link101": {
+            "dst_id": "11111111-1111-1111-1111-000000000002",
+            "dst_view_id": "inputRows",
+            "isGoto": false,
+            "src_id": "11111111-1111-1111-1111-000000000001",
+            "src_view_id": "output0"
+        }
+    },
+    "property_map": {
+        "error": {
+            "error_behavior": {
+                "value": "none"
+            }
+        },
+        "info": {
+            "author": {
+                "value": "hmelfi@snaplogic.com"
+            },
+            "label": {},
+            "notes": {
+                "value": ""
+            },
+            "pipeline_doc_uri": {
+                "value": null
+            },
+            "purpose": {
+                "value": null
+            }
+        },
+        "input": {},
+        "output": {},
+        "settings": {
+            "imports": {
+                "value": []
+            },
+            "param_table": {
+                "value": []
+            },
+            "tags": {
+                "value": []
+            }
+        }
+    },
+    "render_map": {
+        "default_snaplex": null,
+        "detail_map": {
+            "11111111-1111-1111-1111-000000000000": {
+                "error": {},
+                "errors": {},
+                "grid_x_int": 1,
+                "grid_y_int": 2,
+                "index": null,
+                "input": {},
+                "output": {},
+                "recommendation_id": null,
+                "rot_int": 0,
+                "rot_tail_int": 0,
+                "source": "snap catagory"
+            },
+            "11111111-1111-1111-1111-000000000001": {
+                "error": {},
+                "errors": {},
+                "grid_x_int": 2,
+                "grid_y_int": 2,
+                "index": null,
+                "input": {},
+                "output": {},
+                "recommendation_id": null,
+                "rot_int": 0,
+                "rot_tail_int": 0,
+                "source": "snap catagory"
+            },
+            "11111111-1111-1111-1111-000000000002": {
+                "error": {},
+                "errors": {},
+                "grid_x_int": 3,
+                "grid_y_int": 2,
+                "index": null,
+                "input": {},
+                "output": {},
+                "recommendation_id": null,
+                "rot_int": 0,
+                "rot_tail_int": 0,
+                "source": "snap catagory"
+            }
+        },
+        "notes": {
+            "0e6b1ba7-6a2e-4865-a862-f46d837ffc35": {
+                "content": "Per SnapCode:\n\nTo finish setup in the Designer:\n1. Open SQL_Server_to_Snowflake in ConnectFasterInc / HMelfi/SnapCode\n2. Click the SQLServerSelect snap \u2192 Settings \u2192 select your SQL Server account (sedemo DB)\n3. Click the SnowflakeBulkUpsert snap \u2192 Settings \u2192 select your Snowflake account (DEMO_DB)\n4. Save and re-validate \u2014 it should pass clean",
+                "created": "2026-07-13T18:13:48.268Z",
+                "creator": "Harvey Melfi",
+                "height": "180px",
+                "width": "767px",
+                "x": 247.6313146830291,
+                "y": 42.10107847016546
+            }
+        },
+        "pan_x_num": 0,
+        "pan_y_num": 0,
+        "scale_ratio": 1
+    },
+    "snap_map": {
+        "11111111-1111-1111-1111-000000000000": {
+            "class_id": "com-snaplogic-snaps-sqlserver-select",
+            "class_version": 3,
+            "instance_id": "11111111-1111-1111-1111-000000000000",
+            "property_map": {
+                "account": {
+                    "account_ref": {
+                        "expression": false,
+                        "value": {
+                            "label": {
+                                "expression": false,
+                                "value": "MS SQL Server EMEA SE Demo"
+                            },
+                            "ref_class_id": {
+                                "value": "com-snaplogic-snap-api-sql-accounts-sqlserverdatabaseaccount"
+                            },
+                            "ref_id": {
+                                "expression": false,
+                                "value": null
+                            }
+                        }
+                    }
+                },
+                "error": {
+                    "error0": {
+                        "label": {
+                            "value": "error0"
+                        },
+                        "view_type": {
+                            "value": "document"
+                        }
+                    },
+                    "error_behavior": {
+                        "value": "fail"
+                    }
+                },
+                "info": {
+                    "label": {
+                        "value": "Read All Rows \u2013 sedemo.Customer_HM"
+                    },
+                    "notes": {
+                        "value": null
+                    }
+                },
+                "input": {},
+                "output": {
+                    "outputRows": {
+                        "label": {
+                            "value": "outputRows"
+                        },
+                        "view_type": {
+                            "value": "document"
+                        }
+                    }
+                },
+                "settings": {
+                    "autoCommit": {
+                        "value": "Use account setting"
+                    },
+                    "fetchOutputFieldsInSchema": {
+                        "value": false
+                    },
+                    "ignoreEmptyResult": {
+                        "value": false
+                    },
+                    "maxRetryProp": {
+                        "expression": false,
+                        "value": 0
+                    },
+                    "orderBy": {
+                        "value": []
+                    },
+                    "outputFields": {
+                        "value": []
+                    },
+                    "passThrough": {
+                        "value": true
+                    },
+                    "retryIntervalProp": {
+                        "expression": false,
+                        "value": 1
+                    },
+                    "rowversion": {
+                        "value": false
+                    },
+                    "schemaName": {
+                        "expression": false,
+                        "value": "sedemo"
+                    },
+                    "sessionParamsProp": {
+                        "value": []
+                    },
+                    "stagingMode": {
+                        "value": "In memory"
+                    },
+                    "tableName": {
+                        "expression": false,
+                        "value": "Customer_HM"
+                    },
+                    "unique_identifier_column_option": {
+                        "value": "Convert to lower case (default)"
+                    }
+                }
+            }
+        },
+        "11111111-1111-1111-1111-000000000001": {
+            "class_id": "com-snaplogic-snaps-transform-datatransform",
+            "class_version": 4,
+            "instance_id": "11111111-1111-1111-1111-000000000001",
+            "property_map": {
+                "account": {
+                    "account_ref": {
+                        "value": {}
+                    }
+                },
+                "error": {
+                    "error0": {
+                        "label": {
+                            "value": "error0"
+                        },
+                        "view_type": {
+                            "value": "document"
+                        }
+                    },
+                    "error_behavior": {
+                        "value": "fail"
+                    }
+                },
+                "info": {
+                    "label": {
+                        "value": "Map Customer_HM Fields to Snowflake Columns"
+                    },
+                    "notes": {
+                        "value": null
+                    }
+                },
+                "input": {
+                    "input0": {
+                        "label": {
+                            "value": "input0"
+                        },
+                        "view_type": {
+                            "value": "document"
+                        }
+                    }
+                },
+                "output": {
+                    "output0": {
+                        "label": {
+                            "value": "output0"
+                        },
+                        "view_type": {
+                            "value": "document"
+                        }
+                    }
+                },
+                "settings": {
+                    "execution_mode": {
+                        "value": "Validate & Execute"
+                    },
+                    "nullSafeAccess": {
+                        "value": true
+                    },
+                    "omitExpressionIfMissing": {
+                        "value": false
+                    },
+                    "passThrough": {
+                        "value": false
+                    },
+                    "transformations": {
+                        "value": {
+                            "mappingRoot": {
+                                "value": "$"
+                            },
+                            "mappingTable": {
+                                "value": [
+                                    {
+                                        "expression": {
+                                            "expression": true,
+                                            "value": "$IsActive"
+                                        },
+                                        "targetPath": {
+                                            "value": "$ACTIVE_FLG"
+                                        }
+                                    },
+                                    {
+                                        "expression": {
+                                            "expression": true,
+                                            "value": "$AddressLine1"
+                                        },
+                                        "targetPath": {
+                                            "value": "$ADDR_LINE1"
+                                        }
+                                    },
+                                    {
+                                        "expression": {
+                                            "expression": true,
+                                            "value": "$City"
+                                        },
+                                        "targetPath": {
+                                            "value": "$CITY_NM"
+                                        }
+                                    },
+                                    {
+                                        "expression": {
+                                            "expression": true,
+                                            "value": "$Country"
+                                        },
+                                        "targetPath": {
+                                            "value": "$COUNTRY_NM"
+                                        }
+                                    },
+                                    {
+                                        "expression": {
+                                            "expression": true,
+                                            "value": "$CreatedDate"
+                                        },
+                                        "targetPath": {
+                                            "value": "$CREATE_TS"
+                                        }
+                                    },
+                                    {
+                                        "expression": {
+                                            "expression": true,
+                                            "value": "$CustomerID"
+                                        },
+                                        "targetPath": {
+                                            "value": "$CUST_ID"
+                                        }
+                                    },
+                                    {
+                                        "expression": {
+                                            "expression": true,
+                                            "value": "$Email"
+                                        },
+                                        "targetPath": {
+                                            "value": "$EMAIL_ADDR"
+                                        }
+                                    },
+                                    {
+                                        "expression": {
+                                            "expression": true,
+                                            "value": "$FirstName"
+                                        },
+                                        "targetPath": {
+                                            "value": "$FNAME"
+                                        }
+                                    },
+                                    {
+                                        "expression": {
+                                            "expression": true,
+                                            "value": "$LastName"
+                                        },
+                                        "targetPath": {
+                                            "value": "$LNAME"
+                                        }
+                                    },
+                                    {
+                                        "expression": {
+                                            "expression": true,
+                                            "value": "$Phone"
+                                        },
+                                        "targetPath": {
+                                            "value": "$PHONE_NBR"
+                                        }
+                                    },
+                                    {
+                                        "expression": {
+                                            "expression": true,
+                                            "value": "$StateProvince"
+                                        },
+                                        "targetPath": {
+                                            "value": "$STATE_CD"
+                                        }
+                                    },
+                                    {
+                                        "expression": {
+                                            "expression": true,
+                                            "value": "$PostalCode"
+                                        },
+                                        "targetPath": {
+                                            "value": "$ZIP_CD"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "11111111-1111-1111-1111-000000000002": {
+            "class_id": "com-snaplogic-snaps-snowflake-bulkupsert",
+            "class_version": 1,
+            "instance_id": "11111111-1111-1111-1111-000000000002",
+            "property_map": {
+                "account": {
+                    "account_ref": {
+                        "expression": false,
+                        "value": {
+                            "label": {
+                                "expression": false,
+                                "label": "../shared/SL_HM_Account",
+                                "value": "SL_HM_Account"
+                            },
+                            "ref_class_id": {
+                                "value": "com-snaplogic-snap-api-sql-accounts-snowflakedatabaseaccount"
+                            },
+                            "ref_id": {
+                                "expression": false,
+                                "value": null
+                            }
+                        }
+                    }
+                },
+                "error": {
+                    "error0": {
+                        "label": {
+                            "value": "error0"
+                        },
+                        "view_type": {
+                            "value": "document"
+                        }
+                    },
+                    "error_behavior": {
+                        "value": "fail"
+                    }
+                },
+                "info": {
+                    "label": {
+                        "value": "Merge into DEMO_DB.SEDEMO.CUSTOMER_HM"
+                    },
+                    "notes": {
+                        "value": null
+                    }
+                },
+                "input": {
+                    "inputRows": {
+                        "label": {
+                            "value": "inputRows"
+                        },
+                        "view_type": {
+                            "value": "document"
+                        }
+                    }
+                },
+                "output": {},
+                "settings": {
+                    "ConvertInputKeyNamesToUpperCase": {
+                        "value": false
+                    },
+                    "DELETE": {
+                        "value": null
+                    },
+                    "additionalOptions": {
+                        "value": {
+                            "errorLimit": {
+                                "value": 0
+                            },
+                            "errorPercentageLimit": {
+                                "value": 0
+                            },
+                            "nullIf": {
+                                "expression": false,
+                                "value": null
+                            },
+                            "onError": {
+                                "value": "ABORT_STATEMENT"
+                            }
+                        }
+                    },
+                    "bufferSize": {
+                        "expression": false,
+                        "value": 10
+                    },
+                    "chunkFlushSize": {
+                        "expression": false,
+                        "value": 100000000
+                    },
+                    "columnList": {
+                        "value": [
+                            {
+                                "columns": {
+                                    "expression": false,
+                                    "value": "CUST_ID"
+                                }
+                            }
+                        ]
+                    },
+                    "encryptType": {
+                        "value": "None"
+                    },
+                    "executable_during_suggest": {
+                        "value": false
+                    },
+                    "execution_mode": {
+                        "value": "Execute only"
+                    },
+                    "fileFormatObject": {
+                        "expression": false,
+                        "value": null
+                    },
+                    "fileFormatOption": {
+                        "cachedSnapGptGenExpressionsRefinementMode": false,
+                        "expression": true,
+                        "snapGptEnabled": false,
+                        "value": null
+                    },
+                    "fileFormatType": {
+                        "expression": false,
+                        "value": "CSV"
+                    },
+                    "kmsKey": {
+                        "expression": false,
+                        "value": null
+                    },
+                    "loadEmptyStrings": {
+                        "value": true
+                    },
+                    "parallelism": {
+                        "value": 1
+                    },
+                    "schemaName": {
+                        "expression": false,
+                        "value": "SEDEMO"
+                    },
+                    "sessionParamsProp": {
+                        "value": []
+                    },
+                    "sqlQueryManagement": {
+                        "value": "Continue to execute queued queries when pipeline is stopped or if it fails"
+                    },
+                    "stagingLocation": {
+                        "expression": false,
+                        "value": "Internal"
+                    },
+                    "tableName": {
+                        "expression": false,
+                        "value": "CUSTOMER_HM"
+                    }
+                }
+            }
+        }
+    }
+}
